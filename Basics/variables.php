@@ -32,6 +32,16 @@
 
     echo($peso);
 
+    $pokemons =[
+        "pikachu" => "electrico",
+        "charmander" => "fuego",
+        "squirtle" => "agua",
+        "bulbasaur" => "planta",
+    ];
+ 
+
+    echo($pokemons["pikachu"]);
+
 ?>
 
 <ul>
