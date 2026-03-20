@@ -26,12 +26,11 @@ unset($ch);
 
 <head>
     <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
-<title>la proxima pelicula de marvel</title>
-<!-- Centered viewport -->
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
->
+    <title>la proxima pelicula de marvel</title>
+    <!-- Centered viewport -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
 </head>
 
 <main>
@@ -43,9 +42,7 @@ unset($ch);
     </section>
 
     <hgroup>
-        <h3> <?= $data["title"];?> . se estrena en : <?= $data["days_until"]; ?> dias  </h3>
+        <h3> <?= $data["title"]; ?> . se estrena en : <?= $data["days_until"]; ?> dias </h3>
         <p>fecha de estreno: <?= $data["release_date"];  ?> </p>
     </hgroup>
 </main>
-
-
